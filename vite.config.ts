@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages project site is hosted under /EMF/.
+    base: '/EMF/',
     plugins: [
       react(),
       tailwindcss(),
